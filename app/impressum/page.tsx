@@ -26,7 +26,7 @@ export default function Impressum() {
         <br />
         Design & Konzept: <a href="https://www.jakobtimm.de/" target="_blank"> Jakob Timm &#10154;</a>
         <br />
-        Beteiligung Inhaltspflege: Katharina Kögel
+        Inhaltspflege: Katharina Kögel
       </div>
       <h3 className="section-title">Information gemäß § 36 VSBG</h3>
       <div style={{ maxWidth: 800 }}>

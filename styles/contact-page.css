@@ -5,7 +5,7 @@
   font-family: "NunitoSans";
   font-weight: 200;
   font-size: 20px;
-  background: linear-gradient(to right, rgba(255, 110, 0, 0.78), rgba(255, 110, 0, 0.6));
+   background: linear-gradient(to right, rgba(54, 3, 56, 0.3), rgba(51, 3, 58, 0.2));
   padding: 50px;
 }
 
@@ -18,7 +18,13 @@
 .contact-form-container a {
   font-weight: 200;
   text-decoration: none;
-  color: #000;
+  color: rgb(249, 246, 242);
+}
+
+.contact-form-container a:hover {
+  font-weight: 200;
+  text-decoration: none;
+  color: rgba(220, 150, 237, 0.8);
 }
 
 .contact-form-row {
@@ -39,7 +45,7 @@
 .contact-form-row .item input,
 textarea {
   border-radius: 8px;
-  border: solid black 3px;
+  border: solid rgb(241, 238, 219) 3px;
   height: 45px;
   background-color: transparent;
   padding: 10px;
@@ -51,7 +57,7 @@ textarea {
 }
 
 .contact-form-row button {
-  background-color: #000;
+  background-color: #290a39;
   height: 45px;
   border-radius: 8px;
   color: white;

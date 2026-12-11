@@ -17,7 +17,7 @@ const Faqs = () => {
   return (
     <div className="boring-page-wrapper">
       <div className="collapsible-text-boxes">
-        <CollapsibleText
+        {/*<CollapsibleText
           title="Wie viel werden die Tickets an der Abendkasse kosten? "
           text={
             <div>
@@ -36,15 +36,15 @@ const Faqs = () => {
           }
           isOpen={currOpen === 0}
           handleClick={() => toggleOpen(0)}
-        />
-        <CollapsibleText
+        />*/}
+        {/*<CollapsibleText
           title="Wann beginnt das Festival jeweils an den beiden Tagen? "
           text="Am Freitag beginnt der Einlass um 15 Uhr und das Programm endet um 1 Uhr nachts.
                   Am Samstag geht es mit dem Einlass um 13:30 Uhr los und das Programm endet um Mitternacht beziehungsweise um 1 Uhr,
                   je nach Witterungsverhältnissen geht die Himmelsbeobachtung vielleicht noch etwas länger."
           isOpen={currOpen === 1}
           handleClick={() => toggleOpen(1)}
-        />
+        />*/}
         <CollapsibleText
           title="Kann man auf dem Festivalgelände übernachten?"
           text="Nein, dafür gibt es leider keine Strukturen. Aber das Programm und alles drum herum sind die Anreise an beiden Tagen trotzdem wert."

@@ -156,17 +156,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div className="sponsor-logo-wrap-section">
 
               <div className="sponsor-logo-row">
-                <div className="sponsor-logo-container">
-                  <a href="https://www.zeit-stiftung.de" target="_blank" title="Zeit Stiftung Bucerius">
-                    <Image
-                      src="/sponsors/zeit-stiftung-bucerius.png"
-                      alt="Zeit Stiftung Bucerius"
-                      height="136"
-                      width="296"
-                      className="sponsor-logo"
-                    />
-                  </a>
-                </div>
+
 
                 <div className="sponsor-logo-container">
                   <a href="https://www.nordmetall-stiftung.de/" target="_blank" title="Nordmetall-Stiftung">
@@ -182,35 +172,38 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </div>
 
 
+                {/*
                 <div className="sponsor-logo-container">
                   <a href="https://buhck-stiftung.de/" target="_blank" title="Buhck-Stiftung">
                     <Image src="/sponsors/BST_Logo.png" alt="Buhck-Stiftung" width="400" height="78" className="sponsor-logo" />
                   </a>
                 </div>
+                */}
 
+                {/*
                 <Spacer height={32} />
                 <div>
                    <p> <small>Dieses Projekt wird aus Mitteln des <a href="https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf" target="_blank" title="Bezirksamt Bergedorf"> Bezirksamts Bergedorf
                     </a>  gefördert. </small> </p>
-                </div>
+                </div>*/}
 
 </div>
 </div>
-
+{/*
 <Spacer height={32} />
             <div>
               <strong>Gesponsert durch</strong>
             </div>
-
+*/}
 <div className="sponsor-logo-wrap-section2">
 
 
               <div className="sponsor-logo-row">
-                <div className="sponsor-logo-container">
+               {/* <div className="sponsor-logo-container">
                   <a href="https://www.bergedorf-bille.de/" target="_blank" title="Bergedorf Bille">
                     <Image src="/sponsors/bergedorf_bille.png" alt="Bergedorf Bille" width="400" height="78" className="sponsor-logo" />
                   </a>
-                </div>
+                </div>*/}
                 {/*
                 <div className="sponsor-logo-container">
                   <a href="https://www.asta-uhh.de/" target="_blank" title="AStA Hamburg">
@@ -271,6 +264,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
                   
 </div>
+
 
 <Spacer height={32} />
             <div>

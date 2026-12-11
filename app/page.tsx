@@ -68,19 +68,19 @@ export default async function Page() {
   return (
     <>
       <Image className="header-logo" src="/logo-without-dates.png" alt="Sternstunden Festival Logo" width="827" height="434" />
-        <div className="content-box">
+        <div className="content-box no">
 
 
                 <Image
                     src="/SSF26_Briefkopf.jpg"
-                    alt="Ankündigung Sternstunden Festival 17. & 18. Juli"
+                    alt="Ankündigung Sternstunden Festival 16. & 17. Juli 2027"
                     width="1240"
                     height="877"
                     className="hom-image"
                 />
 
         </div>
-      <div className="content-box split-box">
+      {/*<div className="content-box split-box">
       <div className="text-box">
           <div>
               <h2 style={{ textAlign: "left" }}> Bald geht es los! </h2>
@@ -101,7 +101,7 @@ export default async function Page() {
       </div>
           <div className="responsive-spacer-15"> </div>
         <div className="text-box">
-                <h2 style={{ textAlign: "left" }}> Werde Teil der Sternstunden 2026! </h2>
+                <h2 style={{ textAlign: "left" }}> Werde Teil der Sternstunden 2027! </h2>
                 <p> Damit unser Festival am 17. & 18. Juli auf dem Gelände der Hamburger Sternwarte gelingt, suchen wir noch helfende Hände - egal, ob für kurze Einsätze oder mehrere Schichten. Als Dankeschön gibt es - je nach Einsatz- freien Eintritt, Verpflegung und weitere Goodies.<br /> </p>
                 Jede Unterstützung ist willkommen!
                 <p>Du hast Zeit und Lust? <br />Dann melde dich  <a href="https://helfer.uhhmusik.de/login" target="_blank" title="Helferlink">
@@ -109,20 +109,7 @@ export default async function Page() {
               </p>
             </div>
         </div>
-        <Spacer height={32}/>
-        <div className="content-box">
-
-              <div  className="home-image">
-                <Link href="/programm" target="_blank" title="Programm 2026">
-                    <Image
-                        src="/Programmpost.png"
-                        alt="Programm-Ankündigung Sternstundenfestival 2026"
-                        width="1080"
-                        className="home-image"
-
-                    />
-                </Link>
-          </div> </div>
+        <Spacer height={32}/>*/}
 
         {/* <div className="content-box">
         <Zoomable title="Musikalisches Lineup 2025">
@@ -138,18 +125,20 @@ export default async function Page() {
 
       <Spacer height={32} />
         <div className="content-box video-container">
+            <Spacer height={8} />
             <div>AFTERMOVIE 2025</div>
+            <Spacer height={8} />
             <iframe className="video"  frameBorder="0"
                     src="https://www.youtube-nocookie.com/embed/XGiNFSrd4oA?si=NTvr_Y7HMB3X5IxF"></iframe>
         </div>
-        <Spacer height={32}/>
+       {/* <Spacer height={32}/>
         <div className="content-box" style={{flexDirection: "column"}}>
             <PhotoSlider imagesWithPlaceholders={imagesWithPlaceholders}/>
             <strong>Rückblick 2025</strong>
             <a href="https://beyondportrait.de" target="_blank" title="Beyond Portrait Fotografie">
                 (c) beyond.portrait &#10154;
         </a>
-      </div>
+      </div>*/}
     </>
   );
 }

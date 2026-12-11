@@ -1,17 +1,19 @@
 * {
   box-sizing: border-box;
   font-family: "NunitoSans";
+  color: rgb(249, 246, 242);
 }
 
 @font-face {
   font-family: "SofiaProLight";
   src: url("Sofia Pro Light.otf");
+  color: rgb(249, 246, 242);
 }
 
 @font-face {
   font-family: "NunitoSans";
   src: url("NunitoSans.ttf");
-  color: #151529;
+  color: rgb(254, 243, 224);
 }
 
 @media screen and (max-width: 768px) {
@@ -27,11 +29,11 @@ a {
   text-decoration: strong;
   text-decoration: none;
   /*color: rgba(240, 129, 54);*/
-  color: rgba(29, 64, 149, 0.8);
+  color: rgba(220, 150, 237, 0.8);
 }
 
 a:hover {
-  color: black;
+  color: rgb(122, 35, 130);
 }
 
 
@@ -43,6 +45,7 @@ a:hover {
   top: 0;
   background-color: rgba(0, 0, 0, 0.8);
   z-index: 104500;
+  color: rgb(249, 246, 242);
 }
 
 .modal-content {  

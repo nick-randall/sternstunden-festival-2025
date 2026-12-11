@@ -51,22 +51,23 @@ const DesktopMenu: React.FC = () => {
   return (
     <nav
       className="menu-wrapper"
-      style={{ background: scrollIsAtTopOfPage ? "linear-gradient(to right, rgb(253, 244, 219, 0.3), rgb(239, 132, 84, 0.3))" : "" }}
       onMouseLeave={handleMouseLeave}
     >
       <div className="menu-bar">
         <div className="menu-items-wrapper">
-
+{/* 
            <Link href="/tickets" className="menu-item-container">
             <div className={`menu-item ${currDropdown === "tickets" && "hovered"}`} onMouseEnter={() => handleMouseEnter("tickets")}>
               Tickets
             </div>
           </Link>
-          <Link href="/programm" className="menu-item-container" onMouseEnter={() => handleMouseEnter("programm")}>
+          */}
+          {/* <Link href="/programm" className="menu-item-container" onMouseEnter={() => handleMouseEnter("programm")}>
             <div className={`menu-item ${currDropdown === "programm" && "hovered"}`} ref={programHoverRef}>
               Programm
             </div>
           </Link>
+          */}
           <ShrinkingMenuLogo scrollIsAtTopOfPage={scrollIsAtTopOfPage} />
           <Link href="/info" className="menu-item-container" onMouseEnter={() => handleMouseEnter("info")}>
             <div className={`menu-item ${currDropdown === "info" && "hovered"}`} ref={infoHoverRef}>
@@ -124,11 +125,12 @@ const DesktopMenu: React.FC = () => {
                   Anfahrt
                 </Link>
               </li>
-              <li>
+              {/*<li>
                 <Link href="/lageplan" className="menu-dropdown-link">
                   Lageplan
                 </Link>
               </li>
+              */}
               <li>
                 <Link href="/faqs" className="menu-dropdown-link">
                   FAQs

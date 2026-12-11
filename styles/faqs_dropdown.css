@@ -30,7 +30,7 @@
 }
 .show-answer .item-answer {
     display: block;
-    background: orange;
+    background: linear-gradient(to right, rgba(54, 3, 56, 0.3), rgba(51, 3, 58, 0.2));
 }
 .show-answer .close {
     display: inline;

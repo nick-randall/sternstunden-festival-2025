@@ -2,7 +2,7 @@
   /* background: linear-gradient(to right, rgb(253, 244, 219, 0.3), rgb(239, 132, 84, 0.3));  */
   /*background-color: rgba(251, 252, 240, 0.5);
   */
-  background-color: rgba(255, 170, 0, 0.6);
+  background-color: rgba(17, 11, 15, 0.5);
   position: fixed;
   z-index: 100;
   width: 100%;
@@ -30,7 +30,7 @@
   align-items: center;
   justify-content: space-between;
   padding: 5px 20px;
-  background-color: rgba(255, 170, 0, 0.7);
+  background-color: rgba(17, 11, 15, 0.5);
 }
 
 .menu-items-wrapper {
@@ -44,8 +44,7 @@
 }
 
 .menu-bar {
-  /* background-color: rgba(251, 252, 240, 0.5);*/
-  background-color: rgba(255, 170, 0, 0.7);
+  background-color:   rgba(17, 11, 15, 0.5);
   display: flex;
   justify-content: center;
   transition: height 1s ease;
@@ -54,7 +53,7 @@
 .mobile-menu {
   height: 0px;
   overflow: scroll;
-  background-color: rgba(255, 170, 0, 1);
+  background-color: rgba(24, 1, 27, 0.7);
   transition: all 0.8s ease;
   font-family: 'NunitoSans';
 }
@@ -68,7 +67,7 @@
   cursor: pointer;
   padding-left: 30px;
   width: 100vw;
-  color: black;
+  color: rgb(249, 246, 242);
   font-weight: 700;
   margin-top: 2rem;
   font-size: 1.8rem;
@@ -77,11 +76,11 @@
 }
 
 .mobile-menu-item-text {
-  color: black;
+  color: rgb(249, 246, 242);
 }
 
 .mobile-menu-item-text:hover {
-  color: rgba(240, 60, 54);
+  color: rgb(50, 29, 59);
 }
 
 .hamburger {
@@ -99,7 +98,7 @@
   height: 4px;
   width: 30px;
 
-  background: black;
+  background: rgb(243, 234, 234);
   display: block;
   -webkit-transform: rotate(0deg);
   transform: rotate(0deg);
@@ -135,12 +134,12 @@
   font-size: 1.4rem;  
   text-transform: none;
   text-decoration: none;
-  color: black;
+  color: rgb(249, 246, 242);
 
 }
 
 .mobile-sub-menu-item:hover{
-  color: black;
+  color: rgb(187, 140, 218)
 }
 
 .menu-item {
@@ -154,7 +153,7 @@
 
 .menu-item.hovered,
 .menu-dropdown-list li a:hover {
-  color: rgba(240, 60, 54)
+  color: rgb(187, 140, 218)
 }
 
 .menu-item-container {
@@ -163,7 +162,7 @@
   align-items: center;
   height: 100%;
   text-decoration: none;
-  color: black;
+  color: rgb(249, 246, 242);
 }
 
 .menu-item.logo {
@@ -182,7 +181,7 @@
   /* background: linear-gradient(to right, rgb(232, 0, 233, 0.12), rgb(37, 3, 192, 0.12));  */
   /* same as #e800e9, #2503c0 */
  /* background-color: rgba(251, 252, 240, 0.7);*/
-  background-color: rgba(255, 170, 0, 1);
+  background-color: rgba(17, 11, 15, 0.7);
 
   transition: 1s ease;
 }
@@ -195,13 +194,14 @@
 
 .menu-dropdown-list li {
   font-size: 1.2rem;
-  color: #000;
+  color: rgb(249, 246, 242);
   list-style: none;
   font-size: 18px;
 }
 
 .menu-dropdown-list li a {
   text-decoration: none;
-  color: #000;
+  color: rgb(249, 246, 242);
   display: block;
 }
+

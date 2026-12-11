@@ -50,17 +50,17 @@ const MobileMenu: React.FC = () => {
           </div>
         </div>
         <div className={`mobile-menu ${isOpen ? "open" : ""}`} ref={menuRef}>
-          <div className="mobile-menu-item">
+         {/* <div className="mobile-menu-item">
             <Link href="/tickets" className="mobile-menu-item-container" onClick={toggleMenu}>
               <div className="mobile-menu-item-text">Tickets</div>
             </Link>
-          </div>
-          <div className="mobile-menu-item">
+          </div>*/}
+          {/* <div className="mobile-menu-item">
             <Link href="/kuenstlerinnen" className="mobile-menu-item-container" onClick={toggleMenu}>
               <div className="mobile-menu-item-text">Artists</div>
 
             </Link>
-              <div className="mobile-sub-menu-item">
+             <div className="mobile-sub-menu-item">
               <Link href="/programm" className="mobile-menu-item-container" onClick={toggleMenu}>
                 <div className="mobile-menu-item-text">Programm</div>
               </Link>
@@ -75,7 +75,7 @@ const MobileMenu: React.FC = () => {
                 <div className="mobile-menu-item-text">Festival App</div>
               </Link>
             </div>
-          </div>
+          </div>*/}
                 {/*<div className="mobile-sub-menu-item">
               <Link href="/planeten" className="mobile-menu-item-container" onClick={toggleMenu}>
                 <div className="mobile-menu-item-text">Planetenrundgang</div>
@@ -90,11 +90,11 @@ const MobileMenu: React.FC = () => {
                 <div className="mobile-menu-item-text">Anfahrt</div>
               </Link>
             </div>
-            <div className="mobile-sub-menu-item">
+            {/*<div className="mobile-sub-menu-item">
               <Link href="/lageplan" className="mobile-menu-item-container" onClick={toggleMenu}>
                 <div className="mobile-menu-item-text">Lageplan</div>
               </Link>
-            </div>
+            </div>*/}
             <div className="mobile-sub-menu-item" onClick={toggleMenu}>
               <Link href="/faqs" className="mobile-menu-item-container">
                 <div className="mobile-menu-item-text">FAQs</div>
